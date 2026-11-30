@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Школьный виджет</string>
+    <string name="widget_lesson">Следующий урок</string>
+    <string name="widget_marks">Последние оценки</string>
+    <string name="widget_lesson_desc">Текущий и следующие уроки из «Моей школы»</string>
+    <string name="widget_marks_desc">Свежие оценки из «Моей школы»</string>
+</resources>
